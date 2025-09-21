@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NeoLumora_X — Innovations</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Quick inline styles for demonstration */
+    body { font-family: 'Inter', sans-serif; margin:0; padding:0; background:#f9f9f9; }
+    .section { padding: 60px 20px; }
+    .section-title { font-family: 'Space Grotesk', sans-serif; font-size: 2.2em; margin-bottom: 10px; }
+    .muted { color: #666; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .project-card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition: transform 0.2s; }
+    .project-card:hover { transform: translateY(-5px); }
+    .project-card a { text-decoration:none; color:inherit; display:block; }
+    .project-media img { width:100%; display:block; }
+    .project-body { padding:15px; }
+    .learn-more { margin-top:10px; font-weight:600; color:#007BFF; }
+    .learn-more:hover { text-decoration:underline; }
+    header, footer { background:#111; color:#fff; padding:15px 20px; }
+    header .main-nav a { color:#fff; margin-left:15px; text-decoration:none; }
+    header .main-nav a:hover { text-decoration:underline; }
+    .brand-title { font-weight:800; font-size:1.5em; }
+    .brand-sub { font-size:0.9em; color:#ccc; }
+    footer { font-size:0.9em; text-align:center; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden>NX</div>
+      <div class="brand-text">
+        <div class="brand-title">NeoLumora_X</div>
+        <div class="brand-sub">Innovation · Technology · Humanity</div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO MINI -->
+  <section class="section hero-mini">
+    <div class="container narrow">
+      <h1 class="section-title">Innovations</h1>
+      <p class="muted">A curated list of projects — click a card to view details and animations.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+          <a href="vehicle-accident.html">
+            <div class="project-media">
+              <img src="https://via.placeholder.com/380x220?text=Car+Interior+Placeholder" alt="Vehicle Accident Prevention">
+            </div>
+            <div class="project-body">
+              <h3>Vehicle Accident Detection & Prevention</h3>
+              <p class="muted small">Status: Innovated • 2025</p>
+              <p class="project-excerpt">A system that detects accidents and prevents escalation — sensors, alerts, and safety automation.</p>
+              <p class="learn-more">Learn More →</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Example Project 2 -->
+        <article class="project-card">
+          <a href="ai-robot.html">
+            <div class="project-media">
+              <img src="https://via.placeholder.com/380x220?text=AI+Robot+Placeholder" alt="AI Robot">
+            </div>
+            <div class="project-body">
+              <h3>Eli: Human-like AI Robot</h3>
+              <p class="muted small">Status: Prototype • 2025</p>
+              <p class="project-excerpt">A humanoid AI robot designed for assistance, communication, and learning tasks.</p>
+              <p class="learn-more">Learn More →</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Example Project 3 -->
+        <article class="project-card">
+          <a href="smart-home.html">
+            <div class="project-media">
+              <img src="https://via.placeholder.com/380x220?text=Smart+Home+Placeholder" alt="Smart Home Automation">
+            </div>
+            <div class="project-body">
+              <h3>Smart Home Automation</h3>
+              <p class="muted small">Status: Released • 2024</p>
+              <p class="project-excerpt">A system that automates home appliances, lighting, and security through AI-enabled devices.</p>
+              <p class="learn-more">Learn More →</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container narrow">
+      <h2 class="section-title">Contact</h2>
+      <p class="muted">Email: <a class="mailto" href="mailto:neolumoraxofficial1@gmail.com">neolumoraxofficial1@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container narrow">
+      <div class="footer-row">
+        <div>© <span id="year2"></span> NeoLumora_X Team</div>
+        <div>Built for humanity • No advertisements</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Auto-update year in footer
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

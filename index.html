@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NeoLumora_X — Innovation · Technology · Humanity</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top navigation -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden>NX</div>
+      <div class="brand-text">
+        <div class="brand-title">NeoLumora_X</div>
+        <div class="brand-sub">Innovation · Technology · Humanity</div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#about">About</a>
+      <a href="#purpose">Purpose</a>
+      <a href="#contact">Contact</a>
+      <a class="btn-link" href="innovation.html">Innovation</a>
+    </nav>
+  </header>
+
+  <!-- HERO with particle canvas and main statement -->
+  <section id="hero" class="hero-section">
+    <canvas id="hero-canvas" class="hero-canvas"></canvas>
+
+    <div class="hero-content">
+      <h1 class="hero-title">Innovation. Technology. Humanity.</h1>
+      <p class="hero-sub">NeoLumora_X — an Indian technological team creating humane, sustainable, and futuristic solutions for people, animals and nature.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="#purpose">Explore Our Purpose</a>
+        <a class="btn-ghost" href="innovation.html">Explore Innovations</a>
+      </div>
+    </div>
+
+    <!-- subtle floating 3D element (CSS) -->
+    <div class="floating-3d" aria-hidden>
+      <div class="rot-cube">
+        <div>Neo</div><div>Lumora</div><div>X</div><div>Neo</div><div>Lumora</div><div>X</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purpose (six centered cards) -->
+  <section id="purpose" class="section purpose-section">
+    <div class="container narrow">
+      <h2 class="section-title">Our Core Focus</h2>
+      <p class="muted">We combine design, research, and engineering to craft solutions that protect life and strengthen communities.</p>
+
+      <div class="grid-cards">
+        <div class="card point-card">Futuristic Web Solutions</div>
+        <div class="card point-card">AI Integration & Automation</div>
+        <div class="card point-card">3D Interactive Experiences</div>
+        <div class="card point-card">Sustainable Technology</div>
+        <div class="card point-card">Life & Safety Innovations</div>
+        <div class="card point-card">Research & Development</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About (below) -->
+  <section id="about" class="section about-section">
+    <div class="container medium">
+      <h2 class="section-title">About NeoLumora_X</h2>
+      <p class="lead">NeoLumora_X Team is an Indian technology group committed to developing humane, ethical and scalable solutions. We design and build systems that help people and protect life — from vehicle safety systems to AI-driven tools for the environment.</p>
+      <p>We focus on responsibility: projects must be useful for humans, animals and nature. We believe technology is best when it preserves life and dignity.</p>
+    </div>
+  </section>
+
+  <!-- Quick contact block on homepage -->
+  <section id="contact" class="section contact-section">
+    <div class="container narrow">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="muted">Name: <strong>NeoLumora_X Team</strong></p>
+      <p class="muted">Email: <a class="mailto" href="mailto:neolumoraxofficial1@gmail.com">neolumoraxofficial1@gmail.com</a></p>
+      <p class="muted">We are from India — an Indian technological team working for humanity, animals, and nature.</p>
+
+      <!-- simple contact form (frontend only) -->
+      <form id="contact-form" class="contact-form" onsubmit="handleContactSubmit(event)">
+        <input name="name" type="text" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Your email" required>
+        <textarea name="message" rows="4" placeholder="Your message" required></textarea>
+        <div class="form-actions">
+          <button class="btn-primary" type="submit">Send message</button>
+          <a class="btn-ghost" href="mailto:neolumoraxofficial1@gmail.com">Or email us directly</a>
+        </div>
+        <p id="contact-note" class="muted tiny"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container narrow">
+      <div class="footer-row">
+        <div>© <span id="year"></span> NeoLumora_X Team</div>
+        <div>Built for humanity • No advertisements</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

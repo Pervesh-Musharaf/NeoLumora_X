@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Accident Detection & Prevention</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(0,0,0,0.6);
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #00e6ff;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .back-link a {
+      color: #00e6ff;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #00e6ff;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    .back-link a:hover {
+      background: #00e6ff;
+      color: #0f2027;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Vehicle Accident Detection & Prevention System
+  </header>
+
+  <div class="container">
+    <h2>Overview</h2>
+    <p>
+      The Vehicle Accident Detection & Prevention System is a smart innovation designed to make road travel safer for humans and animals. It combines modern sensors, Arduino-based control, and GSM/GPS technology to prevent accidents and alert emergency contacts when incidents occur.
+    </p>
+
+    <h2>Key Features</h2>
+    <p>
+      • <b>Drowsiness Detection:</b> An eye-blink IR sensor monitors the driver’s eyes. If signs of sleepiness are detected, the system sounds an alarm and stops the motor.  
+    </p>
+    <p>
+      • <b>Alcohol Detection:</b> Using the MQ3 sensor, the system checks whether the driver is under the influence of alcohol. If detected, the motor is disabled and an alert is sent.  
+    </p>
+    <p>
+      • <b>Human & Animal Detection:</b> A PIR sensor identifies motion near the vehicle, preventing collisions with pedestrians or animals.  
+    </p>
+    <p>
+      • <b>Crash Detection:</b> The ADXL335 accelerometer monitors sudden impacts or flips. If an accident is detected, the system triggers an emergency response.  
+    </p>
+    <p>
+      • <b>Temperature Monitoring:</b> The LM35 sensor keeps track of overheating in the system, ensuring safe operation.  
+    </p>
+    <p>
+      • <b>GPS & GSM Alerts:</b> The NEO-6M GPS and SIM900A GSM module send the exact accident location via SMS, and also place calls to predefined emergency numbers.  
+    </p>
+    <p>
+      • <b>Motor Control:</b> The L298N driver allows the system to automatically stop the vehicle in dangerous situations.  
+    </p>
+
+    <h2>How It Works</h2>
+    <p>
+      When the system detects a dangerous condition (drowsiness, alcohol, collision, or motion ahead), it immediately activates a buzzer, cuts the motor, and displays the warning on the LCD screen. If the event is critical, the GSM module sends an SMS with the GPS coordinates and makes automatic emergency calls to family and authorities.  
+    </p>
+
+    <h2>Impact</h2>
+    <p>
+      This innovation focuses on protecting not just the driver but also passengers, pedestrians, animals, and the environment. By combining prevention with rapid emergency response, it reduces the chances of fatalities and ensures quicker help during accidents.  
+    </p>
+
+    <div class="back-link">
+      <a href="innovation.html">← Back to Innovations</a>
+    </div>
+  </div>
+</body>
+</html>
